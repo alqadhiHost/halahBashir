@@ -1,0 +1,412 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الإلكتروني</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- WowSlider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/wow-slider@1.3.0/css/wow.css">
+    <!-- ملف CSS الموحد -->
+
+    <link rel="stylesheet" href="css/style.css">
+         <!-- مكتبة jQuery -->
+        
+         <link rel="stylesheet" type="text/css" href="engine1/style.css" />
+         <script type="text/javascript" src="engine1/jquery.js"></script>
+    <style>
+        /* تخصيص إضافي للسلايدر */
+        .fullscreen-slider {
+            height: 400px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wowslider {
+            width: 100% !important;
+            height: 400px !important;
+        }
+
+        .ws-images ul {
+            height: 400px !important;
+        }
+
+            .ws-images ul li {
+                height: 400px !important;
+            }
+
+                .ws-images ul li img {
+                    width: 100%;
+                    height: 400px !important;
+                    object-fit: cover;
+                }
+
+        .ws-title {
+            font-family: 'Cairo', sans-serif !important;
+            background: rgba(78, 115, 223, 0.85) !important;
+            padding: 15px !important;
+            border-radius: 5px;
+            bottom: 20px !important;
+            font-size: 18px !important;
+        }
+
+        .ws_bullets {
+            bottom: 10px !important;
+            z-index: 100;
+        }
+
+        @media (max-width: 768px) {
+            .fullscreen-slider,
+            .wowslider,
+            .ws-images ul,
+            .ws-images ul li,
+            .ws-images ul li img {
+                height: 300px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">موقعي</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">خدماتنا</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">معرض الأعمال</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" id="loginBtn">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+   
+  <!-- Start WOWSlider.com BODY section -->
+<div id="wowslider-container1">
+    <div class="ws_images"><ul>
+            <li><img src="images/Slider/dandelion445228_1280.jpg" alt="Railway Station" title="مرحبا بكم في موقعي" id="wows1_0"/>A train on its way</li>
+            <li><img src="images/Slider/flowers19830_1280.jpg" alt="Subway Station" title="تصميم هالة بشير القاضي" id="wows1_1"/>تصميم هالة بشير القاضي</li>
+            <li><img src="images/Slider/rose456561_1280.jpg" alt="Train" title="تصميم الويب" id="wows1_2"/>Inside of empty wagon</li>
+         
+        </ul></div>
+        <div class="ws_bullets"><div>
+            <a href="#" title="مرحبا بكم في موقعي"><span><img src="data1/tooltips/railwaystation619082.jpg" alt="مرحبا بكم في موقعي"/>1</span></a>
+            <a href="#" title="تصميم هالة بشير القاضي"><span><img src="data1/tooltips/station1018177.jpg" alt="تصميم هالة بشير القاضي"/>2</span></a>
+            <a href="#" title="تصميم هالة بشير القاضي"><span><img src="data1/tooltips/train932835.jpg" alt="تصميم الويب"/>3</span></a>
+            <a href="#" title="مشروع تصميم الويب"><span><img src="data1/tooltips/trainstation1101943.jpg" alt="كل الملاحظات تهمنا"/>4</span></a>
+            <a href="#" title="هذا الموقع تجريبي"><span><img src="data1/tooltips/underground1081975.jpg" alt="Underground"/>5</span></a>
+        </div></div>
+    <div class="ws_shadow"></div>
+    </div>	
+    <script type="text/javascript" src="engine1/wowslider.js"></script>
+    <script type="text/javascript" src="engine1/script.js"></script>
+    <!-- End WOWSlider.com BODY section -->
+    
+    <!-- Hero Section بعد السلايدر -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4">مرحباً بكم في موقعنا</h1>
+            <p class="lead">هذا موقع تجريبي لمشروع تصميم الويب</p>
+            <button class="btn btn-light btn-lg" id="registerBtn">إنشاء حساب جديد</button>
+        </div>
+    </section>
+
+    <!-- Features Section using Grid -->
+    <section class="container features-grid">
+        <div class="feature-card">
+            <i class="fas fa-paint-brush fa-3x mb-3 text-primary"></i>
+            <h3>تصميم مبتكر</h3>
+            <p>نقدم لكم أحدث التصاميم العصرية التي تناسب جميع الأذواق</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-code fa-3x mb-3 text-primary"></i>
+            <h3>تطوير ويب</h3>
+            <p>نطور مواقع ويب بتقنيات حديثة وسريعة الاستجابة</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-mobile-alt fa-3x mb-3 text-primary"></i>
+            <h3>متجاوب مع جميع الشاشات</h3>
+            <p>جميع تصاميمنا متجاوبة مع مختلف أحجام الشاشات</p>
+        </div>
+    </section>
+
+    <!-- Table Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">أسعار خدماتنا</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>الخدمة</th>
+                        <th>التفاصيل</th>
+                        <th>السعر</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>تصميم موقع أساسي</td>
+                        <td>5 صفحات، تصميم متجاوب</td>
+                        <td>7000 ر.ي</td>
+                    </tr>
+                    <tr>
+                        <td>تصميم موقع متكامل</td>
+                        <td>10 صفحات، نظام إدارة محتوى</td>
+                        <td>12000 ر.ي</td>
+                    </tr>
+                    <tr>
+                        <td>تصميم متجر إلكتروني</td>
+                        <td>منتج غير محدود، بوابة دفع</td>
+                        <td>35000 ر.ي</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4>عن الموقع</h4>
+                    <p>هذا موقع تجريبي تم إنشاؤه لمشروع مقرر تصميم الويب من اعداد الطالبة هالة بشير القاضي</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>روابط سريعة</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">الرئيسية</a></li>
+                        <li><a href="about.html" class="text-white">من نحن</a></li>
+                        <li><a href="contact.html" class="text-white">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>وسائل التواصل</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">© 2025 جميع الحقوق محفوظة | من إعداد الطالبة/ هالة بشير القاضي</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">تسجيل الدخول</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">كلمة المرور</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">إنشاء حساب جديد</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registerForm">
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label">الاسم الكامل</label>
+                            <input type="text" class="form-control" id="registerName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">كلمة المرور</label>
+                            <input type="password" class="form-control" id="registerPassword" required minlength="6">
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerConfirmPassword" class="form-label">تأكيد كلمة المرور</label>
+                            <input type="password" class="form-control" id="registerConfirmPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">إنشاء حساب</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <!-- Toast للإشعارات العامة -->
+        <div id="liveToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto">إشعار</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body"></div>
+        </div>
+
+        <!-- Toast ترحيبي يظهر عند فتح الصفحة -->
+        <div id="welcomeToast" class="toast" role="alert" data-bs-delay="5000">
+            <div class="toast-header bg-primary text-white">
+                <strong class="me-auto">مرحباً بك!</strong>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body bg-light">
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-graduation-cap text-primary me-2"></i>
+                    <div>
+                        <h6 class="mb-1">مرحباً بكم في موقعي</h6>
+                        <p class="mb-0">مشروع الويب من إعداد الطالبة/ هالة بشير القاضي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/wow-slider@1.3.0/js/wow.min.js"></script>
+
+    <script>
+        // تفعيل نمط Bootstrap للعناصر
+        $(document).ready(function() {
+            // عرض الإشعار الترحيبي عند تحميل الصفحة
+            const welcomeToast = new bootstrap.Toast(document.getElementById('welcomeToast'));
+            welcomeToast.show();
+
+            // تهيئة WowSlider أولاً وقبل كل شيء
+            $(function() {
+                $('.wowslider').wowSlider({
+                    effect: 'slide',
+                    direction: 'rtl',
+                    autoPlay: true,
+                    delay: 4000,
+                    width: '100%',
+                    height: '400px',
+                    bullets: true,
+                    captions: true,
+                    controls: true,
+                    responsive: true
+                });
+            });
+
+            // فتح نافذة تسجيل الدخول
+            $('#loginBtn').click(function(e) {
+                e.preventDefault();
+                $('#loginModal').modal('show');
+            });
+
+            // فتح نافذة إنشاء حساب
+            $('#registerBtn').click(function(e) {
+                e.preventDefault();
+                $('#registerModal').modal('show');
+            });
+
+            // التحقق من صحة بيانات تسجيل الدخول
+            $('#loginForm').submit(function(e) {
+                e.preventDefault();
+                const email = $('#loginEmail').val();
+                const password = $('#loginPassword').val();
+
+                if (email && password) {
+                    showToast('تم تسجيل الدخول بنجاح!');
+                    $('#loginModal').modal('hide');
+                } else {
+                    showToast('يرجى ملء جميع الحقول', 'error');
+                }
+            });
+
+            // التحقق من صحة بيانات إنشاء حساب
+            $('#registerForm').submit(function(e) {
+                e.preventDefault();
+                const name = $('#registerName').val();
+                const email = $('#registerEmail').val();
+                const password = $('#registerPassword').val();
+                const confirmPassword = $('#registerConfirmPassword').val();
+
+                if (!name || !email || !password || !confirmPassword) {
+                    showToast('يرجى ملء جميع الحقول', 'error');
+                    return;
+                }
+
+                if (password !== confirmPassword) {
+                    showToast('كلمتا المرور غير متطابقتين', 'error');
+                    return;
+                }
+
+                if (password.length < 6) {
+                    showToast('كلمة المرور يجب أن تكون 6 أحرف على الأقل', 'error');
+                    return;
+                }
+
+                showToast('تم إنشاء الحساب بنجاح!');
+                $('#registerModal').modal('hide');
+            });
+
+            // تحميل محتوى Ajax
+            function loadContent(url, targetElement) {
+                $.ajax({
+                    url: url,
+                    method: 'GET',
+                    success: function(data) {
+                        $(targetElement).html(data);
+                    },
+                    error: function() {
+                        showToast('حدث خطأ أثناء تحميل المحتوى', 'error');
+                    }
+                });
+            }
+
+            // عرض الإشعارات
+            function showToast(message, type = 'success') {
+                const toast = new bootstrap.Toast(document.getElementById('liveToast'));
+                const toastBody = document.querySelector('#liveToast .toast-body');
+                const toastHeader = document.querySelector('#liveToast .toast-header');
+
+                toastBody.textContent = message;
+
+                if (type === 'error') {
+                    toastHeader.style.backgroundColor = '#f8d7da';
+                    toastBody.style.backgroundColor = '#f8d7da';
+                } else {
+                    toastHeader.style.backgroundColor = '#d4edda';
+                    toastBody.style.backgroundColor = '#d4edda';
+                }
+
+                toast.show();
+            }
+            });
+    </script>
+</body>
+</html>

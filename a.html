@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wow Slider - ارتفاع 400 بكسل</title>
+    
+    <!-- مكتبة jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- مكتبات Wow Slider -->
+    <link rel="stylesheet" type="text/css" href="https://www.wowslider.com/sliders/css/5wowslider.css" />
+    <script type="text/javascript" src="https://www.wowslider.com/sliders/js/5wowslider.js"></script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body, html {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #2c3e50;
+            color: white;
+            border-radius: 5px;
+        }
+        
+        .slider-container {
+            width: 100%;
+            height: 400px;
+            margin: 0 auto 30px;
+            border: 5px solid #fff;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .wowslider-container {
+            width: 100% !important;
+            height: 400px !important;
+        }
+        
+        .wowslider-container .ws_images ul {
+            height: 400px !important;
+        }
+        
+        .wowslider-container .ws_images ul li img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        
+        .ws_bullets {
+            bottom: 15px !important;
+            z-index: 100;
+        }
+        
+        .ws-title {
+            font-size: 1.5em !important;
+            background: rgba(0,0,0,0.6);
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+        
+        .content {
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .info-box {
+            background: #e7f4ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-right: 4px solid #3498db;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>عرض Wow Slider بارتفاع 400 بكسل</h1>
+    </header>
+    
+    <div class="slider-container">
+        <!-- بداية Wow Slider -->
+        <div class="wowslider-container">
+            <div class="ws_images">
+                <ul>
+                    <li><img src="/images/Slider/dandelion445228_1280.jpg" alt="مناظر طبيعية" title="مناظر طبيعية" id="wows1_0"/></li>
+                    <li><img src="/images/Slider/flowers19830_1280.jpg" alt="جبال" title="جبال" id="wows1_1"/></li>
+                    <li><img src="/images/Slider/rose456561_1280.jpg" alt="غابات" title="غابات" id="wows1_2"/></li>
+                </ul>
+            </div>
+            <div class="ws_bullets">
+                <a href="#" title="مناظر طبيعية"><span>1</span></a>
+                <a href="#" title="جبال"><span>2</span></a>
+                <a href="#" title="غابات"><span>3</span></a>
+                <a href="#" title="غروب الشمس"><span>4</span></a>
+            </div>
+        </div>
+        <!-- نهاية Wow Slider -->
+    </div>
+    
+    <div class="content">
+        <h2>معلومات عن السلايدر</h2>
+        <p>هذا السلايدر مصمم بعرض كامل للشاشة وارتفاع ثابت 400 بكسل، مع إمكانية إضافة محتوى آخر أسفله.</p>
+        
+        <div class="info-box">
+            <p>يستخدم هذا السلايدر مكتبة Wow Slider مع مكتبة jQuery. يمكنك استبدال الصور المعروضة بروابط الصور الخاصة بك.</p>
+        </div>
+        
+        <h2>مميزات السلايدر</h2>
+        <p>• تصميم متجاوب يعمل على جميع أحجام الشاشات</p>
+        <p>• انتقال سلس بين الصور</p>
+        <p>• نقاط التنقل أسفل السلايدر</p>
+        <p>• عرض عناوين الصور</p>
+        <p>• ارتفاع ثابت 400 بكسل مع عرض كامل</p>
+    </div>
+    
+    <footer>
+        <p>تم التصميم باستخدام Wow Slider و jQuery</p>
+    </footer>
+</div>
+
+<script type="text/javascript">
+    $(document).ready(function() {
+        // تهيئة السلايدر
+        $('.wowslider-container').wowSlider({
+            effect: 'fall',
+            prev: '',
+            next: '',
+            duration: 20 * 100,
+            delay: 20 * 100,
+            width: 1920,
+            height: 400, // تغيير الارتفاع إلى 400 بكسل
+            autoPlay: true,
+            autoPlayVideo: false,
+            playPause: false,
+            stopOnHover: false,
+            loop: false,
+            bullets: true,
+            caption: true,
+            captionEffect: 'parallax',
+            controls: true,
+            controlsThumb: false,
+            responsive: 1,
+            fullScreen: false,
+            gestures: 2,
+            onBeforeStep: 0,
+            images: 0
+        });
+        
+        // ضبط حجم السلايدر
+        function resizeSlider() {
+            $('.wowslider-container').css({
+                'width': '100%',
+                'height': '400px'
+            });
+            
+            $('.wowslider-container .ws_images ul').css('height', '400px');
+            $('.wowslider-container .ws_images ul li img').css('height', '400px');
+        }
+        
+        // استدعاء الدالة عند تحميل الصفحة وتغيير حجم النافذة
+        resizeSlider();
+        $(window).resize(resizeSlider);
+    });
+</script>
+
+</body>
+</html>
